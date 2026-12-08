@@ -2,6 +2,7 @@ version: 2.1
 
 orbs:
   go: circleci/go@1.7.1
+  qlty: qltysh/qlty-orb@0.1.2
 
 commands:
   attach-workspace:
@@ -134,6 +135,9 @@ jobs:
           name: run unit tests
           command: |
             make test-unit
+      - qlty/coverage_publish:
+          files: _output/unit.cov
+          format: coverprofile
 
   run-integration-test:
     machine:

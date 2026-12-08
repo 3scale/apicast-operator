@@ -133,6 +133,8 @@ make test
 make test-unit
 ```
 
+This also writes a Go coverage profile to `_output/unit.cov`, which CI publishes to [Qlty](https://qlty.sh/gh/3scale/projects/apicast-operator).
+
 #### Run end-to-end tests
 
 ```sh

@@ -175,8 +175,9 @@ endif
 	license_finder --decisions-file=$(DEPENDENCY_DECISION_FILE)
 
 # Run unit tests
-test-unit: generate fmt vet manifests ## Run Unit tests.
-	go test ./... -tags unit -v -timeout 0
+test-unit: generate fmt vet manifests ## Run Unit tests and write the coverage profile to _output/unit.cov.
+	mkdir -p $(PROJECT_PATH)/_output
+	go test ./... -tags unit -v -timeout 0 -covermode=count -coverprofile=$(PROJECT_PATH)/_output/unit.cov
 
 # Run integration tests
 # Runnning integration tests with a local kind cluster until envtest issues are fixed

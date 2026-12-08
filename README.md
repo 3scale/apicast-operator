@@ -4,6 +4,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 [![GitHub release](https://img.shields.io/github/v/release/3scale/apicast-operator.svg)](https://github.com/3scale/apicast-operator/releases/latest)
 [![Maintainability](https://qlty.sh/gh/3scale/projects/apicast-operator/maintainability.svg)](https://qlty.sh/gh/3scale/projects/apicast-operator)
+[![Code Coverage](https://qlty.sh/gh/3scale/projects/apicast-operator/test_coverage.svg)](https://qlty.sh/gh/3scale/projects/apicast-operator)
 
 ## Overview
 
