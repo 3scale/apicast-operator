@@ -11,6 +11,7 @@
   * [Run all tests](#run-all-tests)
   * [Run unit tests](#run-unit-tests)
   * [Run end-to-end tests](#run-end-to-end-tests)
+* [Code quality checks with Qlty](#code-quality-checks-with-qlty)
 * [Bundle management](#bundle-management)
   * [Generate an operator bundle image](#generate-an-operator-bundle-image)
   * [Validate an operator bundle image](#validate-an-operator-bundle-image)
@@ -138,6 +139,25 @@ make test-unit
 make kind-create-cluster
 make test-integration
 ```
+
+## Code quality checks with Qlty
+
+The project uses [Qlty](https://docs.qlty.sh/cli/quickstart) for checking code quality (e.g. linting, code smells, style, complexity etc.).
+The new PRs will be automatically checked by [Qlty](https://qlty.sh/gh/3scale/projects/apicast-operator), but you can also run the checks locally on your branch using:
+
+```sh
+qlty check
+qlty smells
+```
+
+These commands will fetch issues in the changed files. To run the complete check on all files, execute:
+
+```sh
+qlty check --all
+qlty smells --all
+```
+
+The `golangci-lint` checks can also be run on their own with `make run-lint`.
 
 ## Bundle management
 

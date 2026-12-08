@@ -3,6 +3,7 @@
 [![CircleCI](https://circleci.com/gh/3scale/apicast-operator/tree/master.svg?style=svg)](https://circleci.com/gh/3scale/apicast-operator/tree/master)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 [![GitHub release](https://img.shields.io/github/v/release/3scale/apicast-operator.svg)](https://github.com/3scale/apicast-operator/releases/latest)
+[![Maintainability](https://qlty.sh/gh/3scale/projects/apicast-operator/maintainability.svg)](https://qlty.sh/gh/3scale/projects/apicast-operator)
 
 ## Overview
 
